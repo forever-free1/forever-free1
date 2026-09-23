@@ -106,8 +106,6 @@ Experiments on Qwen2.5-VL-3B show up to **5.62% mean latency reduction on RTX 30
 
 **A compact framework for understanding and reproducing LLM policy optimization**
 
-`rlite` exposes the complete online-RL training path instead of hiding it behind a large distributed training stack:
-
 **vLLM rollout → verifiable rewards → grouped experience → policy optimization → versioned LoRA synchronization**
 
 It provides **GRPO, DAPO, and GSPO** objectives through a common algorithm interface, with Ray-based rollout/trainer actors, bounded experience buffering, Hugging Face and vLLM rollout backends, token-aware LoRA microbatch training, and explicit rollout-policy version consistency.
